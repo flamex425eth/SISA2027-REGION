@@ -40,7 +40,7 @@
 
 В рамках решения Модуля B применяются:
 - **Сетевое оборудование:** Маршрутизация (BGP, ISIS, OSPF, статические маршруты), Коммутация (VLAN, Trunk), NAT.
-- **Операционные системы:** Alt Linux Workstation, Alt Linux Server.
+- **Операционные системы:** Alt Linux Workstation, Alt Linux Server, EcoRouter, Firewall Ideco.
 - **Инфраструктурные сервисы:** DNS (BIND), DHCP, NTP, SSH.
 - **Серверные решения:** Гипервизоры (Proxmox), СХД, PKI (Центр сертификации), СУБД (PostgreSQL), Системы мониторинга (Zabbix), Резервное копирование.
 
