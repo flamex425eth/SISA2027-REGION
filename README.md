@@ -42,7 +42,7 @@
 - **Сетевое оборудование:** Маршрутизация (BGP, ISIS, OSPF, статические маршруты), Коммутация (VLAN, Trunk), NAT.
 - **Операционные системы:** Alt Linux Workstation, Alt Linux Server, EcoRouter, Firewall Ideco.
 - **Инфраструктурные сервисы:** DNS (BIND), DHCP, NTP, SSH.
-- **Серверные решения:** Гипервизоры (Proxmox), СХД, PKI (Центр сертификации([`openssl`](https://support.servbay.com/ru/other-components/openssl))), СУБД (PostgreSQL), Системы мониторинга (Zabbix), Резервное копирование.
+- **Серверные решения:** Гипервизоры (Proxmox), СХД, PKI (Центр сертификации - [`openssl`](https://support.servbay.com/ru/other-components/openssl)), СУБД (PostgreSQL), Системы мониторинга (Zabbix), Резервное копирование.
 
 ## 🚀 Как пользоваться
 
